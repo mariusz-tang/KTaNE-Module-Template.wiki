@@ -12,3 +12,7 @@ The Unity window contains several tabs within it.
 Additionally, in the same space as the Project tab is the **Console** tab. This is where any logging or errors will show up. In the same space as the Scene tab is also the **Game** tab, which shows the in-game view. Unity should automatically switch to this tab when you press the Play button.
 
 ![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/81ca2a26-15e8-431e-a3e0-a45020f4e36c)
+
+You can click and drag the tabs to change your layout.
+
+![Preferred layout](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/d38cc244-bed4-4b17-8e44-b9b26bcad628)

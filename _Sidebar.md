@@ -5,12 +5,10 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 * [Prerequisites](/TheKuroEver/KTaNE-Module-Template/wiki/Prerequisites)
 * [Creating your Unity project](/TheKuroEver/KTaNE-Module-Template/wiki/Creating-a-Unity-project-for-making-modules)
 * [Unity tabs](/TheKuroEver/KTaNE-Module-Template/wiki/Unity-tabs)
-* [Delegates in C#](https://github.com/TheKuroEver/KTaNE-Module-Template/wiki/Delegates-in-C%23)
+* [Delegates in C#](/TheKuroEver/KTaNE-Module-Template/wiki/Delegates-in-C%23)
 
-## The Template
+## [How to use the template](/TheKuroEver/KTaNE-Module-Template/wiki/How-to-use-the-template)
 
-* Setting up the template
-* Exploring the template
 * What's in the script?
 * Using the animated button script
 
@@ -23,7 +21,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 * How to do lighting
 * Animations - using Unity's animation system
 * Animations - using coroutines
-* Testing - in the TestHarness
+* Testing - in the Test Harness
 * Testing - in-game
 
 ## Uploading your mod

@@ -32,13 +32,13 @@ To get the necessary software for modding, check out Setup.
 
 * Making the manual
 * Filling in the JSON file
-* Uploading to the Steam Workshop
+* Uploading to the Steam Workshop and to the Repository of Manual Pages
 
 ## Extras
 
 * Colourblind support
 * Controller support
-* TwitchPlays support
+* Twitch Plays support
 * Souvenir support
 * Rule seed support
 

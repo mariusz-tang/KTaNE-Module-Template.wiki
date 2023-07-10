@@ -1,5 +1,3 @@
-# How to make a modded KTaNE module
-
 This guide is aimed at complete beginners to making modded modules for Keep Talking and Nobody Explodes. It does not assume knowledge of C# and how to use Unity, although it helps immensely to have some programming experience — <b>this is not a coding tutorial.</b>
 
 ## Setup

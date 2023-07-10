@@ -21,3 +21,5 @@ A version control system is software that is used to keep track of changes you m
 In order to follow along with this guide using the template, you should use <b>Git</b> with <b>GitHub</b>. GitHub offers cloud-based Git repository hosting, which allows you to keep your code safely on the cloud, and to share it with others. I recommend <b>GitHub Desktop</b>, which allows you to interact with GitHub using a GUI instead of the command line or a web browser.
 
 You can get GitHub Desktop [here](https://desktop.github.com). It should prompt you to make a GitHub account (or sign in), and to install Git if you haven't already.
+
+Remember to update your repository by committing and pushing your changes every time you make significant updates to your module.

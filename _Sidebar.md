@@ -2,7 +2,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 
 ## [Home](https://github.com/TheKuroEver/KTaNE-Module-Template/wiki)
 
-To get yourself set up for modding, check out Setup.
+To get the necessary software for modding, check out Setup.
 
 ## Introduction to modding
 

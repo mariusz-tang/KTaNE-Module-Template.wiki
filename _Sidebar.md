@@ -1,8 +1,9 @@
 This sidebar, as with the rest of the wiki, is a work in progress. If a link is missing, that means the relevant page has not been made yet, but is planned.
 
-## [Home](https://github.com/TheKuroEver/KTaNE-Module-Template/wiki)
+## [Home](/TheKuroEver/KTaNE-Module-Template/wiki)
 
-* Setup
+* [Prerequisites](/TheKuroEver/KTaNE-Module-Template/wiki/Prerequisites)
+* [Creating your Unity project](/TheKuroEver/KTaNE-Module-Template/wiki/Creating-a-Unity-project-for-making-modules)
 * Unity basics
 * Delegates
 

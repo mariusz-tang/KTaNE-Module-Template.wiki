@@ -9,5 +9,3 @@ The guide does not assume any knowledge of Unity or Git, but does assume some pr
 <hr/>
 
 The template included in this repository contains some useful things to make mod creation faster and easier, such as a premade blank module, and a basic template script. If you already know what you are doing and would like to use this template, you can install it as a plugin through the [community version of the KTaNE ModKit](https://github.com/Qkrisi/ktanemodkit).
-
-To get more help, join the [Keep Talking and Nobody Explodes](https://discord.gg/K6uQMyBcYZ) Discord server, and visit the `#mod-creation` channel.

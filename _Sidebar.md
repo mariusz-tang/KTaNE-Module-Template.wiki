@@ -19,8 +19,10 @@ To get the necessary software for modding, check out Setup.
 ## How to mod
 
 * Getting started without the template
+* Making text
 * Making selectable buttons
 * Adding sound effects
+* How to do lighting
 * Animations - using Unity's animation system
 * Animations - using coroutines
 * Testing - in the TestHarness
@@ -29,7 +31,16 @@ To get the necessary software for modding, check out Setup.
 ## Uploading your mod
 
 * Making the manual
+* Filling in the JSON file
 * Uploading to the Steam Workshop
+
+## Extras
+
+* Colourblind support
+* Controller support
+* TwitchPlays support
+* Souvenir support
+* Rule seed support
 
 ## Example modules
 

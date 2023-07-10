@@ -5,7 +5,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 * [Prerequisites](/TheKuroEver/KTaNE-Module-Template/wiki/Prerequisites)
 * [Creating your Unity project](/TheKuroEver/KTaNE-Module-Template/wiki/Creating-a-Unity-project-for-making-modules)
 * [Unity tabs](/TheKuroEver/KTaNE-Module-Template/wiki/Unity-tabs)
-* Delegates in C#
+* [Delegates in C#](https://github.com/TheKuroEver/KTaNE-Module-Template/wiki/Delegates-in-C%23)
 
 ## The Template
 

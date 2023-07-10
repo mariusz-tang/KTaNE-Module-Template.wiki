@@ -1,4 +1,4 @@
-There are two versions of the KTaNE ModKit: the [Official ModKit](https://github.com/keeptalkinggame/ktanemodkit), and the [Community ModKit](https://github.com/Qkrisi/ktanemodkit). The Official ModKit is no longer being maintained, so it's recommended that you use the Community ModKit, which has more features such as `KMBombInfoExtensions`.
+There are two versions of the KTaNE ModKit: the [Official ModKit](https://github.com/keeptalkinggame/ktanemodkit), and the [Community ModKit](https://github.com/Qkrisi/ktanemodkit). The Official ModKit is no longer being maintained, so it's recommended that you use the Community ModKit, which has more features such as the plugin manager and the assembly forwarder, fixes a lot of bugs, and has other QoL improvements like the ability to use C#6, upgraded from C#4 in the Official ModKit.
 
 This guide assumes that you are using the Community ModKit.
 

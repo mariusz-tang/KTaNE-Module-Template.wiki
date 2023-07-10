@@ -22,3 +22,9 @@ In Unity Hub, click `Open`, then navigate to the repository directory and open i
 
 ![Opening the project](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/f87449e0-35c4-4ec9-af25-25746ffcdb8d)
 
+# Setting your code editor
+
+If you are doing this for the first time, you may need to configure Unity to use your preferred code editor. Simply go to `Edit > Preferences > External Tools` and set the `External Script Editor` field to your preferred editor. **You may need to click `Browse...` if it is not already available**.
+
+![Set text editor](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/77d5fbf4-41f4-46f5-aa39-2d8bdb993db9)
+

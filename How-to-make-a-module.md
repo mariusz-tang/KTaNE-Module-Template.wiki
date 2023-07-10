@@ -28,6 +28,8 @@ You can get GitHub Desktop [here](https://desktop.github.com). It should prompt 
 
 ### Downloading the template
 
+<b>NOTE: THIS IS CURRENTLY OUTDATED SINCE THIS IS NOW A PLUGIN. UPDATE SOON.</b>
+
 Once you have GitHub Desktop installed and set up, you are ready to download a copy of the template. To do so, click on `Use this template > Create a new repository` at the top of the GitHub page for this repository (you should already be on [this page](https://github.com/TheKuroEver/KTaNE-Modkit-Template)).
 
 ![create-new-repository](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/ba14e59f-c567-42e2-9f04-8221f24ecb52)

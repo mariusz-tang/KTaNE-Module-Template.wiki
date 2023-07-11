@@ -24,7 +24,7 @@ The first three are set to the `KMBombInfo`, `KMAudio`, and `KMBombModule` compo
 
 For more information, see the [Community ModKit Documentation](/Qkrisi/ktanemodkit/wiki).
 
-In addition to these, `s_moduleCount` and `_moduleId` are used to differentiate instances of the module in log files when multiple appear on a bomb or in a session, and `_isSolved` is used to keep track of the module's solve state. This is useful for disabling buttons after a solve, and it's helpful for future Souvenir implementation.
+In addition to these, `s_moduleCount` and `_moduleId` are used to differentiate between instances of the module in log files when multiple appear on a bomb or in a session, and `_isSolved` is used to keep track of the module's solve state. This is useful for disabling buttons after a solve, and it's helpful for future Souvenir implementation.
 
 # Methods
 

@@ -6,7 +6,7 @@ Unity is the game engine upon which the game was built. We also use it to make m
 
 The version of Unity you will need is <b>Unity 2017.4.22</b>, which you can download [here](https://unity.com/releases/editor/whats-new/2017.4.22).
 
-You may be asked to select which modules you would like to install with Unity. I recommend picking <b>Standard Assets</b> only; you should not need any of the other modules, and you can install them at a later time should you need them.
+You may be asked to select which modules you would like to install with Unity. I recommend picking only <b>Standard Assets</b> and, if you are not on Windows, <b>Windows build support</b>; you should not need any of the other modules, and you can install them at a later time should you need them.
 
 ## Code Editor
 

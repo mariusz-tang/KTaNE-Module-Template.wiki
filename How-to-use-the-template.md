@@ -38,5 +38,4 @@ public class ModuleNameModule : MonoBehaviour {
 
 ![Setting up the template](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/310c05a4-a112-4511-b538-e98e1d672a55)
 
-
-
+The module object contains two children: `Module Skeleton` and `Module UI`. The former contains the module background, highlight, and status light parent. I recommend everything else goes in the latter, for organization purposes.

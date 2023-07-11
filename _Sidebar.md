@@ -14,7 +14,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 ## [How to mod](/TheKuroEver/KTaNE-Module-Template/wiki/How-to-mod)
 
 * [Setting up the module](/TheKuroEver/KTaNE-Module-Template/wiki/Setting-up-the-module)
-* Making text
+* [Making text](/TheKuroEver/KTaNE-Module-Template/wiki/Making-text)
 * Making selectable buttons
 * Adding sound effects
 * How to do lighting

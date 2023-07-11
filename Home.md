@@ -4,7 +4,7 @@ Hi! This is my guide for creating modded modules for Keep Talking and Nobody Exp
 
 This guide is intended for people making modded modules for the first time, and aims to take them through creating the mod, making the manual, and uploading to Steam and the [Repository of Manual Pages](https://ktane.timwi.de).
 
-The guide does not assume any knowledge of Unity or Git, but does assume some programming experience (any language will do; C# syntax is easy enough to pick up). <b>This is not a coding tutorial</b>.
+The guide does not assume knowledge of Unity, but does assume some programming experience (any language will do; C# syntax is easy enough to pick up). <b>This is not a coding tutorial</b>.
 
 <hr/>
 

@@ -9,7 +9,7 @@ From the Hierarchy, create an empty `GameObject` and name it to match your modul
 
 ![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/3de90c4e-fbfb-46ff-912c-900b9f464319)
 
-Navigate to `Assets > KMAssets > Models > Components`, and drag the `Component_PuzzleBackground` or `Component_Needy_Background` prefab into your module object as appropriate. Make sure its `Position` is `0, 0, 0`, and set its `Rotation` to `0, 180, 0`. Feel free to remove the attached `Animator` component.
+Navigate to `Assets > KMAssets > Models > Components`, and drag the `Component_PuzzleBackground` prefab into your module object. Make sure its `Position` is `0, 0, 0`, and set its `Rotation` to `0, 180, 0`. Feel free to remove the attached `Animator` component.
 
 ![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/60beff3f-29a0-4ef3-99eb-484ec80e1986)
 

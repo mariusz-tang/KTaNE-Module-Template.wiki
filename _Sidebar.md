@@ -9,8 +9,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 
 ## [How to use the template](/TheKuroEver/KTaNE-Module-Template/wiki/How-to-use-the-template)
 
-* What's in the script?
-* Using the animated button script
+* What's in the main script?
 
 ## How to mod
 
@@ -20,6 +19,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 * Adding sound effects
 * How to do lighting
 * Animations - using Unity's animation system
+    * Using the template animated button script
 * Animations - using coroutines
 * Testing - in the Test Harness
 * Testing - in-game

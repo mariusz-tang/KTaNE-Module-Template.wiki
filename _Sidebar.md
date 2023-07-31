@@ -15,7 +15,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 
 * [Setting up the module](/TheKuroEver/KTaNE-Module-Template/wiki/Setting-up-the-module)
 * [Making text](/TheKuroEver/KTaNE-Module-Template/wiki/Making-text)
-* Making selectable buttons
+* [Making selectable buttons](https://github.com/TheKuroEver/KTaNE-Module-Template/wiki/Making-selectable-objects)
 * Adding sound effects
 * How to do lighting
 * Animations - using Unity's animation system

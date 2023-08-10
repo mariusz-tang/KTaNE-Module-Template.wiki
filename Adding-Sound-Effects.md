@@ -35,6 +35,10 @@ private IEnumerator PlaySound() {
 }
 ```
 
-### Using Unity `AudioSource`s directly
+### I can't hear my sounds in TestHarness!
+
+In order for the sounds to play when using the above method, you need to add the audio file to the `AudioClips` field of the Test Harness.
+
+## Using Unity `AudioSource`s directly
 
 You can also use `AudioSource` to play sounds, which may be useful as this makes it easier to dynamically change the sound's volume, speed, and other properties. A downside to doing this is that these are unaffected by in-game volume settings. (Info on how to overcome this will be added at a later date. For now, consult the `#mod-creation` channel on the [Official KTaNE Discord Server](https://discord.com/invite/K6uQMyBcYZ))

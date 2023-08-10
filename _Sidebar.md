@@ -10,6 +10,11 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 ## [How to use the template](/TheKuroEver/KTaNE-Module-Template/wiki/How-to-use-the-template)
 
 * [What's in the main script?](/TheKuroEver/KTaNE-Module-Template/wiki/The-main-script)
+* Extras
+  * Grayscale background
+  * Alternative component puzzle-background UV-mapping
+  * Animated button component
+  * Example modules
 
 ## [How to mod](/TheKuroEver/KTaNE-Module-Template/wiki/How-to-mod)
 
@@ -18,28 +23,23 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 * [Making selectable buttons](https://github.com/TheKuroEver/KTaNE-Module-Template/wiki/Making-selectable-objects)
 * Adding sound effects
 * How to do lighting
-* Animations - using Unity's animation system
-    * Using the template animated button script
-* Animations - using coroutines
-* Testing - in the Test Harness
-* Testing - in-game
+* Animations
+  * using Unity's animation system
+  * using coroutines
+* Testing
+  * in the Test Harness
+  * in-game
+* Extras
+  * Colourblind support
+  * Controller support
+  * Twitch Plays support
+  * Souvenir support
+  * Rule seed support
+  * How to make a boss module
+  * How to make a needy module
 
 ## Uploading your mod
 
 * Making the manual
 * Filling in the JSON file
 * Uploading to the Steam Workshop and to the Repository of Manual Pages
-
-## Extras
-
-* Colourblind support
-* Controller support
-* Twitch Plays support
-* Souvenir support
-* Rule seed support
-
-## Example modules
-
-* Regular module
-* Boss module
-* Needy module

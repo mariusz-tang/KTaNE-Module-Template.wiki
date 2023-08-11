@@ -41,4 +41,49 @@ In order for the sounds to play when using the above method, you need to add the
 
 ## Using Unity `AudioSource`s directly
 
-You can also use `AudioSource` to play sounds, which may be useful as this makes it easier to dynamically change the sound's volume, speed, and other properties. A downside to doing this is that these are unaffected by in-game volume settings. (Info on how to overcome this will be added at a later date. For now, consult the `#mod-creation` channel on the [Official KTaNE Discord Server](https://discord.com/invite/K6uQMyBcYZ))
+You can also use `AudioSource` to play sounds, which may be useful as this makes it easier to dynamically change the sound's volume, speed, and other properties. A downside to doing this is that these are unaffected by in-game volume settings.
+
+To fix this, we can access the player settings to find the volume at the start of the bomb, and then subscribe to the `OnInteract` event on each button controlling the sound effects volume in the menu dossier to determine when we should update this volume. Note that to do this, we need to first [import the game's assemblies](/TheKuroEver/KTaNE-Module-Template/wiki/Importing-the-game's-assemblies).
+
+```csharp
+using Assets.Scripts.Settings; // PlayerSettingsManager
+using Assets.Scripts.DossierMenu; // SoundMenuPage
+
+public class ModuleModule : MonoBehaviour
+{
+    // ...
+    [SerializeField] private AudioSource _audioSource;
+    private SoundMenuPage _soundMenu;
+    // ...
+
+    private void Awake() {
+        // ...
+        // We should only do this in-game. In the editor, we should just use a default volume which we can set in the Inspector
+        if (!Application.isEditor) {
+            _soundMenu = SceneManager.Instance.GameplayState.Room.MainMenu.SoundMenuPage;
+            // Update our volume whenever the player changes the volume setting
+            _soundMenu.SfxEntryLeft.OnInteract += HandleSFXVolumeChange;
+            _soundMenu.SfxEntryRight.OnInteract += HandleSFXVolumeChange;
+            // Call UpdateVolume to grab the initial volume
+            UpdateVolume();
+        }
+    }
+
+    private bool HandleSFXVolumeChange() {
+        // Wait a short time to make sure the volume value has been updated before we access it
+        Invoke(nameof(UpdateVolume), .05f);
+        return false;
+    }
+
+    private void UpdateVolume() => _audioSource.volume = PlayerSettingsManager.Instance.PlayerSettings.SFXVolume / 100f;
+
+    private void OnDestroy() {
+        if (!Application.isEditor) {
+            // Unsubscribe from the event to prevent exceptions from being thrown if the volume is changed after the bomb has been destroyed
+            _soundMenu.SfxEntryLeft.OnInteract -= HandleSFXVolumeChange;
+            _soundMenu.SfxEntryRight.OnInteract -= HandleSFXVolumeChange;
+        }
+    }
+// ...
+}
+```

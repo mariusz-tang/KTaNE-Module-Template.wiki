@@ -37,6 +37,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
   * Rule seed support
   * How to make a boss module
   * How to make a needy module
+  * Importing the game's assemblies
 
 ## Uploading your mod
 

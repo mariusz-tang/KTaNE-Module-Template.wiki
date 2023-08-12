@@ -37,6 +37,5 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 
 ## Uploading your mod
 
-* Making the manual
-* Filling in the JSON file
+* [Making the manual](/TheKuroEver/KTaNE-Module-Template/wiki/Making-the-manual-and-JSON)
 * Uploading to the Steam Workshop and to the Repository of Manual Pages

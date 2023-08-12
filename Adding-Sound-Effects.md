@@ -2,13 +2,10 @@
 
 To add audio to your module, first import the sounds you'd like to play into your project.
 
-Then, simply call one of [`KMAudio`](https://github.com/Qkrisi/ktanemodkit/wiki/KMAudio)'s `PlaySound` methods. The `name` parameter should exactly match the name of the audio file, without the file extension. Additionally, the file needs to be included in the build; you can do this either by setting `AssetBundle` to `mod.bundle` (1), or by storing a reference to it in your module script as an `AudioClip` and passing its `name` property (2).
+Then, simply call one of [`KMAudio`](https://github.com/Qkrisi/ktanemodkit/wiki/KMAudio)'s `PlaySound` methods. The `name` parameter should exactly match the name of the audio file, without the file extension. Additionally, you need to tag the sounds as part of the `mod.bundle`.
 
-(1):
+When passing in the name of the audio clip, I recommend storing a reference to the `AudioClip` object itself, and using its `name` parameter, as this makes changing sounds later much less error-prone.
 
-![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/73ee4f7c-3aac-4437-8221-c784502e121d)
-
-(2):
 ```csharp
 private KMAudio _audio;
 [SerializeField] private AudioClip _sound;
@@ -17,8 +14,6 @@ private void PlaySound() {
     _audio.PlaySoundAtTransform(_sound.name, transform);
 }
 ```
-
-I personally recommend the latter method, because it means you do not have to update your code and remember to add a new sound to the AssetBundle if you ever want to change a sound—you just set the field to a different audio clip in the Inspector.
 
 ### A note about playing a sound with ref
 

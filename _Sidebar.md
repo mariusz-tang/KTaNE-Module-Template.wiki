@@ -24,9 +24,7 @@ This sidebar, as with the rest of the wiki, is a work in progress. If a link is 
 * [Adding sound effects](/TheKuroEver/KTaNE-Module-Template/wiki/Adding-Sound-Effects)
 * How to do lighting
 * [Animations](/TheKuroEver/KTaNE-Module-Template/wiki/Animations)
-* Testing
-  * in the Test Harness
-  * in-game
+* [Testing](/TheKuroEver/KTaNE-Module-Template/wiki/Testing)
 * Extras
   * Colourblind support
   * Controller support

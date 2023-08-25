@@ -28,15 +28,25 @@ In addition to these, `s_moduleCount` and `_moduleId` are used to differentiate 
 
 # Methods
 
-The script contains several empty methods, which should be removed if not needed.
+The script contains several methods, many of which are empty. You should remove any methods you do not need.
+
+The following methods are called directly by Unity:
 
 ```csharp
+// * Awake is called before anything else.
+private void Awake() {
+    _moduleId = s_moduleCount++;
+
+    _module = GetComponent<KMBombModule>();
+    _bombInfo = GetComponent<KMBombInfo>();
+    _audio = GetComponent<KMAudio>();
+
+    // * Declare other references here if needed.
+}
+
 // * Start is called after Awake has been called on all components in the scene, but before anything else.
 // ! Things like querying edgework need to be done after Awake is called, eg. subscribing to ModuleButton.Selectable.OnInteract.
 private void Start() { }
-
-// * KMBombModule.OnActivate is called once the lights turn on.
-private void Activate() { }
 
 // * Update is called every frame. I don't typically use Update in the main script.
 // ! Do not do resource-intensive tasks here, they will be called every frame and can slow the game down.
@@ -46,17 +56,32 @@ private void Update() { }
 // * Examples of when this happens include when the bomb explodes, and if the player quits to the office.
 // * Sometimes, it helps to run code at these times, for example to stop looping sounds.
 private void OnDestroy() { }
+```
+
+There are other game-related events which you may want to define custom handlers for:
+
+```csharp
+// * KMBombModule.OnActivate is called once the lights turn on.
+private void Activate() { }
 
 // * These are quite self-explanatory.
 private void OnBombExploded() { }
 private void OnBombSolved() { }
 ```
 
-In the `Log` method, change the text in the logging tag (the part in square brackets) to match the module name, then remove the `throw` statement underneath, as shown:
+Subscribe to the events in `Awake`, for example:
 
 ```csharp
-public void Log(string message) {
-    Debug.Log($"[Module Name #{_moduleId}] {message}");
+private void Awake() {
+    _moduleId = s_moduleCount++;
+
+    _module = GetComponent<KMBombModule>();
+    _bombInfo = GetComponent<KMBombInfo>();
+    _audio = GetComponent<KMAudio>();
+
+    _module.OnActivate += Activate;
+    _bombInfo.OnBombExploded += OnBombExploded;
+    _bombInfo.OnBombSolved += OnBombSolved;
 }
 ```
 

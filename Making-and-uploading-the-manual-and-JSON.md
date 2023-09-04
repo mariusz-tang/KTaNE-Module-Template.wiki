@@ -2,6 +2,8 @@ The Community ModKit contains a template manual, but this is usually out-dated. 
 
 ![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/05f74a5d-7fe3-4364-9374-5b92b7492f6a)
 
+## HTML
+
 Follow the instructions in the `Tutorial` HTML file, remembering to delete it when done. This file should tell you everything you need to know, but I'll say some key things here which you can follow to make maintainers' lives easier :)
 
 * define CSS classes in a `style` element instead of using in-line CSS (using `style` attributes)
@@ -10,6 +12,8 @@ Follow the instructions in the `Tutorial` HTML file, remembering to delete it wh
 * try not to exceed the page boundaries set by the background (especially visible in dark mode)
 * minify your component SVG and any other SVGs using [SVGOMG](https://luminoscity.github.io/svgomg/). When making SVGs, make them directly using software like [Inkscape](https://inkscape.org), or ask in the `#repo-discussion` channel of the [Official KTaNE Discord Server](https://discord.gg/K6uQMyBcYZ) for someone to do it for you. Please do not embed PNGs into SVGs.
 * crush PNGs with [PNGCRUSH](https://pmt.sourceforge.io/pngcrush/) (if you find trouble installing this, you can use an online version like [this one](https://www.toptal.com/developers/pngcrush/))
+
+## JSON
 
 To make the JSON file, go to the [Repository of Manual Pages](https://ktane.timwi.de) again and go to `Tools > Create new module`, and fill in the form.
 
@@ -21,4 +25,14 @@ If multiple people contributed to your module, remember to fill in the `Contribu
 
 Finally, click `Generate JSON` and save the file (save it as a `.json` file, not `.txt`), renaming it to match the name of your module.
 
-<b>Before sending the manual in `#repo-requests`, remember to lint your manual by sending LogBot a DM with the files attached (as a `.zip` file) and the message `!lint`.</b>
+## Upload
+
+Your manual folder should be structures like so:
+
+* the `HTML` file should be in the `HTML` folder, and the `JSON` file in the `JSON` folder, and have the same name.
+* the component SVG should be in `HTML/img/Component/` and have the same name as the `HTML` and `JSON` files, and any other images should be in `HTML/img/Module Name/`, where the folder has the same name as the aforementioned files.
+* any extra Javascript or CSS files should be in `HTML/js/Modules` or `HTML/css/Modules` respectively, and be named the same as the rest of the files.
+
+Place all your manual files in one folder, and zip it up. Lint your manual by sending LogBot a DM with this `.zip` file attached and the message `!lint`, and fix any errors it throws. Finally, send the file to `#repo-requests`, where a maintainer will pick it up and upload it.
+
+If you have any questions about this process at any point, feel free to drop a question at `#repo-discussion`!

@@ -5,12 +5,11 @@ The Community ModKit contains a template manual, but this is usually out-dated. 
 Follow the instructions in the `Tutorial` HTML file, remembering to delete it when done. This file should tell you everything you need to know, but I'll say some key things here which you can follow to make maintainers' lives easier :)
 
 * define CSS classes in a `style` element instead of using in-line CSS (using `style` attributes)
-  * there are also some classes in `main.css` which may be of use. Some notables include are `invertible`, `centered`, `centered-img`, and `highlightable`.
+  * there are also some classes in `main.css` which may be of use. Some notable ones include `invertible`, `centered`, `centered-img`, and `highlightable`.
 * check that your manual looks good in dark mode. Switch to dark mode by pressing `Alt+W`. Dark mode adds the `dark` class to the `body` element, and any element with the `darkable` class
 * try not to exceed the page boundaries set by the background (especially visible in dark mode)
 * minify your component SVG and any other SVGs using [SVGOMG](https://luminoscity.github.io/svgomg/). When making SVGs, make them directly using software like [Inkscape](https://inkscape.org), or ask in the `#repo-discussion` channel of the [Official KTaNE Discord Server](https://discord.gg/K6uQMyBcYZ) for someone to do it for you. Please do not embed PNGs into SVGs.
 * crush PNGs with [PNGCRUSH](https://pmt.sourceforge.io/pngcrush/) (if you find trouble installing this, you can use an online version like [this one](https://www.toptal.com/developers/pngcrush/))
-* finally, <b>remember to lint your manual by sending LogBot a DM with the message `!lint` <i>before</i> sending it in `#repo-requests`</b>
 
 To make the JSON file, go to the [Repository of Manual Pages](https://ktane.timwi.de) again and go to `Tools > Create new module`, and fill in the form.
 
@@ -21,3 +20,5 @@ Note that you need to upload your module to Steam to fill in the field `Steam ID
 If multiple people contributed to your module, remember to fill in the `Contributors` section at the bottom.
 
 Finally, click `Generate JSON` and save the file (save it as a `.json` file, not `.txt`), renaming it to match the name of your module.
+
+<b>Before sending the manual in `#repo-requests`, remember to lint your manual by sending LogBot a DM with the files attached (as a `.zip` file) and the message `!lint`.</b>

@@ -11,7 +11,7 @@ The template adds a `_Module` folder which contains all of the included items:
 * the `Textures` folder contains the texture used by the aforementioned material.
 * there is a `Module` scene file and a matching prefab file, a blank preview image, and a `README` file which links to this guide.
 
-![Exploring the template](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/5c16eebc-7642-46fb-a2ff-99064f723747)
+![Exploring the template](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/5c16eebc-7642-46fb-a2ff-99064f723747)
 
 # Adding the template to your project
 
@@ -19,7 +19,7 @@ To install the template, open Unity and go to `Keep Talking ModKit > Plugins`, t
 
 Click on `Module Template (By Kuro)`, hit `Install`, then close the Plugins tab once it's installed. You may need to click off of Unity to let it import the template.
 
-![Adding the template](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/8440e5a4-11e4-4881-9ead-486fbc68f11c)
+![Adding the template](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/8440e5a4-11e4-4881-9ead-486fbc68f11c)
 
 # Setting up the template
 
@@ -36,6 +36,6 @@ public class ModuleNameModule : MonoBehaviour {
 
 **The name of the class must match the file name exactly or Unity will not recognise it as a component**.
 
-![Setting up the template](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/310c05a4-a112-4511-b538-e98e1d672a55)
+![Setting up the template](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/310c05a4-a112-4511-b538-e98e1d672a55)
 
 The module object contains two children: `Module Skeleton` and `Module UI`. The former contains the module background, highlight, and status light parent. I recommend everything else goes in the latter, for organization purposes.

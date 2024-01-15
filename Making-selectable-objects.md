@@ -4,7 +4,7 @@ To make selectable objects, such as buttons, you will need to use `KMSelectable`
 
 In Unity, add a `KMSelectable` component to the object you would like to make selectable, and a `KMHighlightable` component to the object you would like to be the highlight of this selectable—this is usually a slightly larger copy of the original object. Set the `Highlight Scale` field of the highlight to `1, 1, 1`, and give it the `HighlightOverlay` material so you can see how it will look.
 
-![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/963a444e-28c4-44dd-9e55-7b106740df32)
+![image](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/963a444e-28c4-44dd-9e55-7b106740df32)
 
 Tip: The highlight is only visible from the inside. This means that if it overlaps with anything, such as the module background, it will not be visible. If you cannot see the bottom of the highlight, you may need to raise it up until there is no overlap.
 
@@ -14,7 +14,7 @@ Set the `Parent` field of the selectable to the `KMSelectable` component of the 
 
 Now, when you press Play, the highlight should show up when you mouse over it.
 
-![selectable](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/b1a1333b-c649-4724-9fa6-17075a24dc2a)
+![selectable](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/b1a1333b-c649-4724-9fa6-17075a24dc2a)
 
 # Make it do something
 

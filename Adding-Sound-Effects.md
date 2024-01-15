@@ -38,7 +38,7 @@ In order for the sounds to play when using the above method, you need to add the
 
 You can also use `AudioSource` to play sounds, which may be useful as this makes it easier to dynamically change the sound's volume, speed, and other properties. A downside to doing this is that these are unaffected by in-game volume settings.
 
-To fix this, we can access the player settings to find the volume at the start of the bomb, and then subscribe to the `OnInteract` event on each button controlling the sound effects volume in the menu dossier to determine when we should update this volume. Note that to do this, we need to first [import the game's assemblies](/TheKuroEver/KTaNE-Module-Template/wiki/Importing-the-game's-assemblies).
+To fix this, we can access the player settings to find the volume at the start of the bomb, and then subscribe to the `OnInteract` event on each button controlling the sound effects volume in the menu dossier to determine when we should update this volume. Note that to do this, we need to first [import the game's assemblies](/mariusz-tang/KTaNE-Module-Template/wiki/Importing-the-game's-assemblies).
 
 ```csharp
 using Assets.Scripts.Settings; // PlayerSettingsManager

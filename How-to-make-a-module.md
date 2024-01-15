@@ -30,9 +30,9 @@ You can get GitHub Desktop [here](https://desktop.github.com). It should prompt 
 
 <b>NOTE: THIS IS CURRENTLY OUTDATED SINCE THIS IS NOW A PLUGIN. UPDATE SOON.</b>
 
-Once you have GitHub Desktop installed and set up, you are ready to download a copy of the template. To do so, click on `Use this template > Create a new repository` at the top of the GitHub page for this repository (you should already be on [this page](https://github.com/TheKuroEver/KTaNE-Modkit-Template)).
+Once you have GitHub Desktop installed and set up, you are ready to download a copy of the template. To do so, click on `Use this template > Create a new repository` at the top of the GitHub page for this repository (you should already be on [this page](https://github.com/mariusz-tang/KTaNE-Modkit-Template)).
 
-![create-new-repository](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/ba14e59f-c567-42e2-9f04-8221f24ecb52)
+![create-new-repository](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/ba14e59f-c567-42e2-9f04-8221f24ecb52)
 
 In the menu that opens, give your repository a suitable name, and optionally a description.
 
@@ -42,15 +42,15 @@ If you wish to download the example modules (more on these at the end) in additi
 
 Finally, click `Create repository from template`.
 
-![set-up-template](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/7bacf8c3-e165-408f-9e86-a8310f8aaa2d)
+![set-up-template](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/7bacf8c3-e165-408f-9e86-a8310f8aaa2d)
 
 Next, open GitHub Desktop. In the top left, click `File > Clone Repository`.
 
-![clone-repository](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/c9aec548-ae9a-4532-b260-4317ea015986)
+![clone-repository](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/c9aec548-ae9a-4532-b260-4317ea015986)
 
 Select your new repository, pick a suitable directory to store the repository in (I recommend making one just for KTaNE modules!), and hit `Clone`.
 
-![clone-repository-menu](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/e2cdc8bc-2b40-4b73-887a-d752159c7825)
+![clone-repository-menu](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/e2cdc8bc-2b40-4b73-887a-d752159c7825)
 
 You may wish to delete or edit the `README.md` file and `ModGuide` directory from your copy of the template.
 
@@ -66,11 +66,11 @@ In the Project tab, rename the `_Module` folder to match the name of your module
 
 In the Hierarchy tab you should now see a Main Camera, Directional Light, TestHarness, and your module.
 
-![set-up-scene](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/7706eebc-a93e-4c0d-9db5-b13e83fa0e9a)
+![set-up-scene](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/7706eebc-a93e-4c0d-9db5-b13e83fa0e9a)
 
 To view the module, double-click it in the Hierarchy, then click the small white cube in the top-right corner to set the view to Isometric mode, and click the green Y-axis indicator to view the module head-on.
 
-![zoom-and-perspective](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/fde822c6-648e-4a6f-bb44-e0d3d66282e9)
+![zoom-and-perspective](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/fde822c6-648e-4a6f-bb44-e0d3d66282e9)
 
 Now, if you click the play button at the top of the screen, a test bomb will start up with the currently empty module on it. Click the play button again to stop the session.
 
@@ -80,7 +80,7 @@ The `Module Type` is also known as the "module ID", and is what is needed by DMG
 
 The `Module Display Name` is the name that will be displayed on the [Repository of Manual Pages](https://ktane.timwi.de).
 
-![module-properties-in-inspector](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/3a697d63-4fc8-44c6-9db6-1cfdb6f6c18c)
+![module-properties-in-inspector](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/3a697d63-4fc8-44c6-9db6-1cfdb6f6c18c)
 
 ### Scripts
 
@@ -92,7 +92,7 @@ This file contains comments about how to use it. I go over these in more detail 
 
 Now, back in Unity, open the `_Scripts` folder and select your module in the Hierarchy and drag the script into the now missing component slot in the Inspector.
 
-![fix-missing-script-issue](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/4f3320a5-1a4b-4fa9-8aa3-79ff89851502)
+![fix-missing-script-issue](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/4f3320a5-1a4b-4fa9-8aa3-79ff89851502)
 
 You should now be ready to customise your mod and implement behaviours. For more help with this, see the example module guides (WIP).
 
@@ -108,15 +108,15 @@ This template contains some extra files that have not yet been mentioned:
 
 In Unity, at the top of the screen, click `Keep Talking ModKit > Configure Mod`, then fill out the information in `ModConfig`. Add a preview image if you haven't already.
 
-![configure-mod](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/44c5e19e-5d8b-4429-a993-4a1cdbf70f9c)
+![configure-mod](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/44c5e19e-5d8b-4429-a993-4a1cdbf70f9c)
 
 Drag your module from the Hierarchy into the prefab file in the Project tab to update the prefab.
 
-![update-prefab](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/4aef4a40-7568-466b-9064-5db608842b41)
+![update-prefab](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/4aef4a40-7568-466b-9064-5db608842b41)
 
 Click on the prefab. You should see that it is has the `mod.bundle` tag. If not, click on `None`, and set it (you may need to first create it by clicking `New...`).
 
-![mod-dot-bundle](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/00c58db5-f426-4fd3-8f26-7ce3c1c61b90)
+![mod-dot-bundle](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/00c58db5-f426-4fd3-8f26-7ce3c1c61b90)
 
 If you would like to include the manual with the module, place a PDF version of it `<RepoName>\Manual\pdfs\Modules\`.
 
@@ -126,11 +126,11 @@ Finally go to `Keep Talking ModKit > Steam Workshop Tool` (start Steam if needed
 
 If the publish button is still greyed-out after entering Change Notes and selecting the module type, simply close the Workshop Tool, and repeat the steps. It's buggy for some reason \<\/3.
 
-![steam-workshop-tool](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/0b4a9e39-dd0d-4e06-ba74-ba5bb8cedfc1)
+![steam-workshop-tool](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/0b4a9e39-dd0d-4e06-ba74-ba5bb8cedfc1)
 
 Finally, navigate to the Steam Workshop Item page by going to Steam, then clicking `<Your Name> > Content > Workshop Items`. At the bottom on the right, set the visibility of the item to `Public`.
 
-![set-visibility-public](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/5c4e3fd6-c2c6-4451-90a9-55f03a19cebe)
+![set-visibility-public](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/5c4e3fd6-c2c6-4451-90a9-55f03a19cebe)
 
 ## Manual
 

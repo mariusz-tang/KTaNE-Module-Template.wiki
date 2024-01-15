@@ -32,11 +32,11 @@ Testing in-game is best, as this is the version of the mod that everyone will se
 
 To get started, first make sure to set your module prefab's `AssetBundle` to `mod.bundle`. Do the same with any other relevant files that are not already linked to your prefab in some way—usually, this will only be audio files which are played through the game's audio system.
 
-![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/7e9e10c0-a047-4ac3-bcbb-8545a8081720)
+![image](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/7e9e10c0-a047-4ac3-bcbb-8545a8081720)
 
 Next, you need to configure your mod by going to `Keep Talking ModKit > Configure Mod`; none of these fields really matter for testing, except for the `OutputFolder`, which is where the module binaries will be after the module is built—the default is `build`.
 
-![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/71691f4d-bdc8-4074-ab1d-81366dd544ed)
+![image](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/71691f4d-bdc8-4074-ab1d-81366dd544ed)
 
 Now, build the module by going to `Keep Talking ModKit > Build AssetBundle` (or by pressing `F7` on your keyboard).
 

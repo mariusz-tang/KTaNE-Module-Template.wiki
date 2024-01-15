@@ -1,6 +1,6 @@
 The Community ModKit contains a template manual, but this is usually out-dated. To get the latest template manual, go to the [Repository of Manual Pages](https://ktane.timwi.de), then go to `More > Template manual`.
 
-![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/05f74a5d-7fe3-4364-9374-5b92b7492f6a)
+![image](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/05f74a5d-7fe3-4364-9374-5b92b7492f6a)
 
 ## HTML
 
@@ -17,7 +17,7 @@ Follow the instructions in the `Tutorial` HTML file, remembering to delete it wh
 
 To make the JSON file, go to the [Repository of Manual Pages](https://ktane.timwi.de) again and go to `Tools > Create new module`, and fill in the form.
 
-![image](https://github.com/TheKuroEver/KTaNE-Module-Template/assets/121342646/e45246f5-43e6-46fb-aa3f-7c94880b8b90)
+![image](https://github.com/mariusz-tang/KTaNE-Module-Template/assets/121342646/e45246f5-43e6-46fb-aa3f-7c94880b8b90)
 
 Note that you need to upload your module to Steam to fill in the field `Steam ID`.
 
